@@ -6,8 +6,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="" href="img/Logo.png">
+    <link rel="icon" href="img/Logo.png">
     <title>Currículo Felipe</title>
 </head>
 <body>
@@ -23,7 +24,7 @@
                 </li>
 
                 <li class="logo">
-                    <img src="img/Logo.png" alt="Logo do portfólio">
+                    <img src="img/Logo.png" alt="Logo do portfólio de Felipe">
                 </li>
 
                 <li>
@@ -39,30 +40,37 @@
     <main>
     <section id="Quem" class="quem">
         <h1>Quem eu sou</h1>
-        <img src="img/Felipe.jpg" alt="Foto">
+        <img src="img/Felipe.jpg" alt="Foto de Felipe Augusto, desenvolvedor de sistemas">
         <h2>Felipe Augusto da Cruz Oliveira</h2>
             <p class="cargo">Analista e Desenvolvedor </p>
                 <p class="cargo">de Sistemas</p>
+
+            <p class="frase">Transformo problemas reais em soluções simples, funcionais e escaláveis.</p>
+            <div class="botoes">
+                <a class="btn btn-primario" href="#Projetos"><i class="fa-solid fa-code"></i> Ver projetos</a>
+                <a class="btn btn-secundario" href="#Contato"><i class="fa-solid fa-envelope"></i> Fale comigo</a>
+            </div>
+
             <nav aria-label="Redes e contatos">
                 <ul>
                     <li>
-                        <a href="https://github.com/Fez2205" target="_blank" rel="noopener noreferrer">
-                            <img src="img/Github.png" alt="git">
+                        <a href="https://github.com/Fez2205" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
                         </a>
                     </li>
                     <li>
-                        <a href="https://www.linkedin.com/in/felipe-augusto-a5958b325/" target="_blank" rel="noopener noreferrer">
-                            <img src="img/linkedin.png" alt="link">
+                        <a href="https://www.linkedin.com/in/felipe-augusto-a5958b325/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
                         </a>
                     </li>
                     <li>
-                        <a href="tel:+5561991211506">
-                            <img src="img/telefone.png" alt="telefone">
+                        <a href="tel:+5561991211506" aria-label="Telefone">
+                            <i class="fa-solid fa-phone"></i>
                         </a>
                     </li>
                     <li>
-                        <a href="mailto:felipeao2205@gmail.com">
-                            <img src="img/E-mail.png" alt="E-mail">
+                        <a href="mailto:felipeao2205@gmail.com" aria-label="E-mail">
+                            <i class="fa-solid fa-envelope"></i>
                         </a>
                     </li>
                 </ul>
@@ -77,29 +85,39 @@
     
             <h2>Site Cial</h2>
             <ul>
-                <li><img src="img/nodejs.png" alt="node"></li>
-                <li><img src="img/supabase.png" alt="supa"></li>
-                <li><img src="img/asaas.png" alt="asaas"></li>
-                <li><img src="img/github.png" alt="git"></li>
+                <li><i class="fa-brands fa-node-js"></i><span>Node.js</span></li>
+                <li><i class="fa-solid fa-bolt"></i><span>Supabase</span></li>
+                <li><i class="fa-solid fa-credit-card"></i><span>Asaas</span></li>
+                <li><i class="fa-brands fa-github"></i><span>GitHub</span></li>
             </ul>
         
-        <img class="Cial" src="img/site cial.png" alt="cial" >
+        <img class="Cial" src="img/site_cial.png" alt="Captura de tela do site Cial" >
         <p class="descricao">Junto com um amigo, estamos desenvolvendo um site para empresa que ele atualmente trabalha, sendo ele responsável pelo frontend e eu pelo backend.
 Estou utilizando Node.js para construir todo o backend juntamente com o Supabase como banco de dados e Asaas para pagamentos</p>
         </section>
         <section id="maria" class="maria">
             <h2>Projeto Maria</h2>
                 <div class="conteudo-maria">
-                    <img class="maria"  src="img/Exemplo.png" alt="maria_foto">
+                    <img class="maria"  src="img/Exemplo.png" alt="Captura de tela do Projeto Maria no WhatsApp">
                     <p class="descricao">Projeto MARIA, feita com o propósito de ajudar as mulheres nos pilares de informação, denúncia e urgência, desenvolvido em parceria com a Secretaria da Mulher de Paracatu, CRAM, com a Polícia Militar e Civil.
 Desenvolvido utilizando WhatsApp sendo o canal, Typebot para disparar as mensagens é o Evolution API para receber as mensagens sendo a ponte com o WhatsApp e o typebot</p>
                     <ul>
-                        <li><img src="img/typebot.png" alt="typebot"></li>
-                        <li><img src="img/evoluiton api.png" alt="evoluiton"></li>
-                        <li><img src="img/whastapp.png" alt="whastapp"></li>           
+                        <li><i class="fa-solid fa-robot"></i><span>Typebot</span></li>
+                        <li><i class="fa-solid fa-plug"></i><span>Evolution API</span></li>
+                        <li><i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span></li>
                     </ul>
                 </div>
         </section>
+
+        <section id="livros" class="cial livros">
+            <h2>App dos Livros</h2>
+            <ul>
+                <li><i class="fa-solid fa-mobile-screen-button"></i><span>Flutter</span></li>
+                <li><i class="fa-solid fa-code"></i><span>Dart</span></li>
+                <li><i class="fa-brands fa-github"></i><span>GitHub</span></li>
+            </ul>
+            <img class="Cial" src="img/app_livros.jpeg" alt="Captura de tela do app dos livros em Flutter">
+            <p class="descricao">Aplicativo mobile feito em Flutter para minha namorada cadastrar e acompanhar os livros, com as músicas que ela define para cada livro.</p>        </section>
     </section>
     
     <section id="Habilidades" class="habilidades">
@@ -107,56 +125,56 @@ Desenvolvido utilizando WhatsApp sendo o canal, Typebot para disparar as mensage
         <h2>Tecnologia</h2>
         <ul class="porcem">
             <li>
-                <img src="img/Javascript.png" alt="Logo javaScript">
+                <i class="fa-brands fa-js" aria-hidden="true"></i>
                 <div class="dados-habilidade">
                     <p>JavaScript   31%</p>
                     <progress value="31" max="100">31</progress>
                 </div>
             </li>
             <li>
-                <img src="img/Github.png" alt="Logo Github">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
                 <div class="dados-habilidade">
                     <p>GitHub   75%</p>
                     <progress value="75" max="100">75</progress>
                 </div>
             </li>
             <li>
-                <img src="img/nodejs.png" alt="Logo Node">
+                <i class="fa-brands fa-node-js" aria-hidden="true"></i>
                 <div class="dados-habilidade">
                     <p>NodeJs   21%</p>
                     <progress value="21" max="100">21</progress>
                 </div>
             </li>
             <li>
-                <img src="img/Sql.png" alt="Logo Sql">
+                <i class="fa-solid fa-database" aria-hidden="true"></i>
                 <div class="dados-habilidade">
                     <p>SQL   35%</p>
                     <progress value="35" max="100">35</progress>
                 </div>
             </li>
             <li>
-                <img src="img/python.png" alt="Logo Python">
+                <i class="fa-brands fa-python" aria-hidden="true"></i>
                 <div class="dados-habilidade">
                     <p>Python   60%</p>
                     <progress value="60" max="100">60</progress>
                 </div>
             </li>
             <li>
-                <img src="img/evoluiton api.png" alt="Logo evoluiton">
+                <i class="fa-solid fa-plug" aria-hidden="true"></i>
                 <div class="dados-habilidade">
                     <p>Evolution API   65%</p>
                     <progress value="65" max="100">65</progress>
                 </div>
             </li>
             <li>
-                <img src="img/supabase.png" alt="Logo supa">
+                <i class="fa-solid fa-bolt" aria-hidden="true"></i>
                 <div class="dados-habilidade">
                     <p>Supabase   45%</p>
                     <progress value="45" max="100">45</progress>
                 </div>
             </li>
             <li>
-                <img src="img/Java.png" alt="Logo java">
+                <i class="fa-brands fa-java" aria-hidden="true"></i>
                 <div class="dados-habilidade">
                     <p>Java   20%</p>
                     <progress value="20" max="100">20</progress>
@@ -206,6 +224,15 @@ Desenvolvido utilizando WhatsApp sendo o canal, Typebot para disparar as mensage
         <p class="subti">
             Entre em contato comigo para projetos, parcerias ou oportunidades.
         </p>
+
+        <nav class="redes" aria-label="Redes sociais">
+            <ul>
+                <li><a href="https://github.com/Fez2205" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+                <li><a href="https://www.linkedin.com/in/felipe-augusto-a5958b325/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                <li><a href="https://www.instagram.com/felip_a_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                <li><a href="mailto:felipeao2205@gmail.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a></li>
+            </ul>
+        </nav>
 
         <form action="#" method="post">
             <label for="nome">Nome:</label>
