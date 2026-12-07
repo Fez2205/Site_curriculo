@@ -303,7 +303,7 @@ header nav ul li.logo img {
     font-family: "Space Mono", sans-serif;
     font-size: 25px;
     color: var(--branco);
-    height: 200px;
+    height: auto;
     padding: 25px 250px;
     font-weight: bolder;
 }
